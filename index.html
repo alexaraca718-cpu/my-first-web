@@ -1,0 +1,225 @@
+<tml!DOCTYPE html>
+<h lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Gustavo Alex Araca Chocllo</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    color:white;
+    overflow-x:hidden;
+    background:black;
+}
+
+/* GALAXIA ANIMADA */
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    background:url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564');
+    background-size:cover;
+    animation:moverGalaxia 60s linear infinite;
+    z-index:-2;
+}
+
+@keyframes moverGalaxia{
+    from{transform:translate(0,0);}
+    to{transform:translate(-25%,-25%);}
+}
+
+/* RAYOS */
+.rayo{
+    position:fixed;
+    top:0;
+    width:3px;
+    height:100vh;
+    background:linear-gradient(white,cyan);
+    opacity:0;
+    animation:caer 3s infinite;
+}
+
+@keyframes caer{
+    0%{opacity:0;transform:translateY(-100%);}
+    20%{opacity:1;}
+    100%{opacity:0;transform:translateY(100%);}
+}
+
+h1{
+    text-align:center;
+    font-size:45px;
+    margin-top:30px;
+    background:linear-gradient(90deg,#00ffcc,#00aaff,#bb00ff,#ff00aa);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:0 0 20px #00ffcc;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px;
+    display:grid;
+    grid-template-columns:350px 1fr;
+    gap:40px;
+}
+
+.section{
+    background:rgba(0,0,0,0.65);
+    padding:20px;
+    border-radius:20px;
+    backdrop-filter:blur(8px);
+    box-shadow:0 0 20px #00ffcc;
+    margin-bottom:30px;
+    transition:0.4s;
+}
+
+.section:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 30px #ff00aa;
+}
+
+.section h2{
+    background: linear-gradient(90deg,#bb00ff,#00ffcc,#ffffff);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border-bottom:2px solid #00ffcc;
+    padding-bottom:5px;
+    font-weight:bold;
+}
+
+.foto-container{
+    text-align:center;
+}
+
+.foto-container img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    border:4px solid #00ffcc;
+    box-shadow:0 0 30px #bb00ff;
+    object-fit:cover;
+}
+
+.robot{
+    position:fixed;
+    bottom:20px;
+    font-size:60px;
+    animation:caminar 15s linear infinite;
+}
+
+@keyframes caminar{
+    from{left:-100px;}
+    to{left:110%;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="rayo" style="left:20%;animation-delay:0s;"></div>
+<div class="rayo" style="left:50%;animation-delay:1s;"></div>
+<div class="rayo" style="left:75%;animation-delay:2s;"></div>
+
+<h1>GUSTAVO ALEX ARACA CHOCLLO</h1>
+
+<div class="container">
+
+<div>
+
+<div class="section foto-container">
+<img src="https://i.postimg.cc/J0XGQwWQ/1772225296620-2.jpg">
+</div>
+
+<div class="section">
+<h2>. DATOS PERSONALES</h2>
+<p>NOMBRE COMPLETO:<br>Gustavo Alex Araca Chocllo</p>
+<p>EDAD:<br>18 años</p>
+<p>CIUDAD:<br>Sucre, Bolivia</p>
+<p>CELULAR:<br>76283322</p>
+</div>
+
+<div class="section">
+<h2>. IDIOMAS</h2>
+<p>Español: Nativo.</p>
+<p>Quechua: Nivel fluido.</p>
+<p>Inglés:  En desarrollo.</p>
+</div>
+
+<div class="section">
+<h2>. HABILIDADES O COMPETENCIAS</h2>
+<p>Pensamiento Lógico-Matemático</p>
+<p>Capacidad analítica para la resolución de problemas.</p>
+<p>Aprendizaje Autónomo</p>
+<p>Adaptabilidad: Facilidad para integrarse a entornos académicos y colaborativos.</p>
+</div>
+
+</div>
+
+<div>
+
+<div class="section">
+<h2>. FORMACIÓN ACADÉMICA</h2>
+<p>EDUCACIÓN SECUNDARIA:  U.E.T.H. Marcelo Quiroga Santa Cruz "B".</p>
+<p>TÍTULO OBTENIDO: Bachiller en humanidades</p>
+<p>EDUCACIÓN UNIVERSITARIA:<br>
+Universidad Mayor,Real y Pontificia San Francisco Xavier de Chuquisaca</p>
+<p>CARRERA: Ingeniería de sistemas ( En curso - 2026)</p>
+</div>
+
+<div class="section">
+<h2>EXPERIENCIA LABORAL.</h2>
+<p>Trabajé como mesero, donde aprendí a tratar con todo tipo de personas, manejar momentos de presión y mantener siempre una buena actitud frente al cliente. (2022-2023)</p>
+
+<p>También me desempeñé como cajero en un restaurante, experiencia que me ayudó a ser más organizado, rápido y responsable. (2024)</p>
+
+<p>En construcción colaboré en distintas tareas físicas, lo que fortaleció mi disciplina, resistencia y capacidad de trabajo en entornos exigentes.(2025)</p>
+</div>
+
+<div class="section">
+<h2>OTROS CURSOS:</h2>
+<p>He participado en cursos y talleres que han complementado mi formación académica.</p>
+<p>Curso de inglés – En curso (2026)</p>
+<p>Curso de Programación Básica – En curso (2026)</p>
+</div>
+
+<div class="section">
+<h2>. MOTIVO POR EL CUAL ESCOGIÓ LA CARRERA</h2>
+<p>
+Elegí esta carrera porque deseo desarrollar soluciones tecnológicas que contribuyan al crecimiento digital y al desarrollo de mi entorno. Cuando estaba en el colegio me llamaba la atención cómo la tecnología puede transformar la manera en que las personas trabajan, estudian y se comunican, y comprendí que detrás de cada sistema, aplicación o plataforma existe el trabajo de profesionales preparados para diseñar y construir esas herramientas.
+</p>
+<p>
+Decidí estudiar Ingeniería de Sistemas porque considero que es una carrera con un gran impacto en el presente y, sobre todo, en el futuro. Vivimos en una era digital donde la información y la automatización son fundamentales para el progreso de las empresas, instituciones y la sociedad en general.
+</p>
+<p>
+Me interesa no solo adquirir conocimientos técnicos, sino también fortalecer habilidades como el trabajo en equipo, el pensamiento lógico, la creatividad y la capacidad de adaptación frente a los cambios tecnológicos.
+</p>
+<p>
+Aspiro a convertirme en un profesional competente, innovador y comprometido con el avance tecnológico. Deseo participar en proyectos que impulsen la transformación digital, contribuyan al desarrollo económico y mejoren la calidad de vida de las personas mediante herramientas tecnológicas accesibles y eficientes.
+</p>
+<p>
+Mi objetivo es  formarme académicamente, ganar experiencia práctica y construir una carrera sólida basada en la ética, la responsabilidad y el aprendizaje continuo.
+Lo que me inspiró fue saber que con esta carrera puedo crear. Puedo desarrollar aplicaciones, automatizar procesos, trabajar con inteligencia artificial, mejorar sistemas que usan miles de personas. Me motiva la idea de que una línea de código escrita por mí pueda facilitar la vida de alguien más.
+</p>
+<p>
+Mi motivación principal es construir un futuro sólido que me permita retribuir todo el esfuerzo y apoyo que he recibido por parte de mi familia.
+</p>
+</div>
+
+<div class="section">
+<h2>REFERENCIAS.</h2>
+<p>Cuento con referencias laborales verificables que pueden ser proporcionadas en caso de requerirse.</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="robot">🤖</div>
+
+</body>
+</html>
